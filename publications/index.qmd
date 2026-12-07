@@ -7,8 +7,11 @@ Within each category, publications are listed in reverse chronological order. Co
 
 ## Preprints
 
-(@) F Gray, <u>S Murk</u>, DR Terno<br>
-Covariant variation for point-particle Lagrangians · [2606.25266](https://arxiv.org/abs/2606.25266)
+(@) F Gray, <u>S Murk</u>, DR Terno, R Vadapalli<br>
+Conservation laws in post-eikonal ray dynamics · [2612.07004](https://arxiv.org/abs/2612.07004)
+
+(@) F Müller, <u>S Murk</u>, D Šafránek<br>
+Maximum-Likelihood Quantum State Tomography via Riemannian Optimization · [2612.06411](https://arxiv.org/abs/2612.06411)
 
 (@) <u>S Murk</u>, I Tan, F Müller, D Šafránek<br>
 Connecting Quantum Tomography and Quantum Retrodiction · [2606.23777](https://arxiv.org/abs/2606.23777) · [{{< fa regular file-code >}} Code](https://github.com/sebastianmurk/2606.23777){.pub-action .pub-action-code target="_blank" rel="noopener"}
@@ -36,6 +39,10 @@ Semiclassical black holes and horizon singularities · [2110.00722](https://arxi
 AVS Quantum Sci. **4** (1), 015606 (2022) · [10.1116/5.0073598](https://doi.org/10.1116/5.0073598)
 
 ## Regular Articles
+
+(@) F Gray, <u>S Murk</u>, DR Terno<br>
+Covariant variation for point-particle Lagrangians · [2606.25266](https://arxiv.org/abs/2606.25266)<br>
+Accepted for publication in Physical Review D · [10.1103/29dv-gdbj](https://doi.org/10.1103/29dv-gdbj)
 
 (@) RA Hennigar, D Kubizňák, <u>S Murk</u>, I Soranidis*<br>
 Thermodynamics of regular black holes in anti-de Sitter space · [2505.11623](https://arxiv.org/abs/2505.11623)<br>
