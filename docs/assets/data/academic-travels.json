@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.4.0",
-    "eventCount": 36,
-    "talkCount": 38,
+    "eventCount": 37,
+    "talkCount": 40,
     "academicHomeCount": 6,
     "researchVisitCount": 3,
     "years": [
@@ -213,6 +213,45 @@
     }
   ],
   "events": [
+    {
+      "id": "2026-aip-congress-sydney",
+      "name": "26th Australian Institute of Physics Congress",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-11",
+      "year": 2026,
+      "type": "Conference",
+      "hostOrganization": "Australian Institute of Physics",
+      "venue": "Belinda Hutchinson Building (H70), University of Sydney",
+      "location": {
+        "address": "Darlington NSW 2008, Australia",
+        "city": "Sydney",
+        "region": "New South Wales",
+        "country": "Australia",
+        "latitude": -33.8920292151231,
+        "longitude": 151.19096906007633
+      },
+      "url": "https://www.aip.org.au/CONGRESS",
+      "talks": [
+        {
+          "order": 1,
+          "title": "Classical-quantum gravity as quantum gravity in disguise",
+          "contributionType": "Talk",
+          "presentationDate": "2026-12-08",
+          "slidesUrl": "/assets/talks/20261208-aip.pdf",
+          "publicationLabel": "Preprint",
+          "publicationUrl": "https://arxiv.org/abs/2506.15291"
+        },
+        {
+          "order": 2,
+          "title": "Connecting quantum tomography and quantum retrodiction",
+          "contributionType": "Talk",
+          "presentationDate": "2026-12-10",
+          "slidesUrl": "/assets/talks/20261210-aip.pdf",
+          "publicationLabel": "Preprint",
+          "publicationUrl": "https://arxiv.org/abs/2606.23777"
+        }
+      ]
+    },
     {
       "id": "2026-giq-seminar-uab-barcelona",
       "name": "Seminar — Grup d'Informació Quàntica, Universitat Autònoma de Barcelona",
@@ -1004,14 +1043,14 @@
       "year": 2020,
       "type": "Conference",
       "hostOrganization": "Sydney Quantum Academy",
-      "venue": "Belinda Hutchinson Building (H70), The University of Sydney",
+      "venue": "Belinda Hutchinson Building (H70), University of Sydney",
       "location": {
-        "address": "Darlington, 2008",
+        "address": "Darlington NSW 2008, Australia",
         "city": "Sydney",
         "region": "New South Wales",
         "country": "Australia",
-        "latitude": -33.8920953692458,
-        "longitude": 151.190966070579
+        "latitude": -33.8920292151231,
+        "longitude": 151.19096906007633
       },
       "talks": [
         {

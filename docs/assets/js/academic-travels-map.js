@@ -1205,12 +1205,13 @@
     const details = document.createElement("dl");
     details.className = "travels-popup-details";
     appendDetail(details, "Venue", event.venue);
+    const address = formatAddress(event.location);
     appendDetail(
       details,
       "Location",
-      [formatAddress(event.location), formatLocation(event.location)]
-        .filter(Boolean)
-        .join(" · "),
+      address.endsWith(`, ${event.location.country}`)
+        ? address
+        : [address, formatLocation(event.location)].filter(Boolean).join(" · "),
     );
     appendDetail(details, "Host", event.hostOrganization);
 

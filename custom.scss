@@ -265,6 +265,8 @@ a:focus {
 }
 
 .news-item {
+  /* Keep the date and title below the fixed navbar when linked from Latest. */
+  scroll-margin-top: 5rem;
   padding: 1.05rem 1.2rem;
   border: 1px solid rgba(47, 64, 83, 0.14);
   border-left: 4px solid rgba(38, 65, 141, 0.55);
@@ -1777,13 +1779,6 @@ body.photos-page.photo-lightbox-open {
   display: block;
   text-wrap: balance;
   white-space: normal;
-}
-
-/* Keep the conference title on two lines in the narrow desktop sidecard. */
-@media (min-width: 821px) {
-  body.home-page .home-up-next-rail .home-latest-title {
-    font-size: 0.80rem !important;
-  }
 }
 
 /* Shift only the top Home-page hero area:
